@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "FileFinder (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "FileFinder (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
